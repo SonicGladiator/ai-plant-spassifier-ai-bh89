@@ -1,4 +1,4 @@
-# 
+# 自动 AI Plant Species Classifier 插件。集成 AI伦理 和 强化学习，性能最大化。
 
 
 
